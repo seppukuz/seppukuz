@@ -1,44 +1,60 @@
 # Hi, I'm Daniel
 
-I build custom Python desktop apps, bots and automation tools that look good and actually work. Trading and crypto bots, live sports and price trackers, data dashboards, scrapers, lead finders, media tools and file utilities: if you can describe it, I can build it.
+I'm a Computer Science student, and I've been taking computers and electronics apart, fixing them and building them for decades. These days my hobby is making Python apps.
 
-I'm a Computer Science student, and I've been building and repairing PCs and electronics for decades.
+Most of them start the same way: something I use every day annoys me, or I can't find a tool that does what I want, so I make my own. Then I keep adding to it.
 
-**Available for freelance work.** Tell me your idea and I'll reply with a plan and a quote.
+## Things I've built
 
-## Projects
+### Seppuku BetTracker
+I wanted all my sports bets on one screen, in plain English, without refreshing three different apps. It follows the games live, fills in a progress bar for every leg and estimates the chance of it coming in. It has four themes, and I can check it from my phone.
 
-| Project | What it does | Built with |
-|---|---|---|
-| **Seppuku BetTracker** | Tracks sports bets live on one screen, with scores and player stats every 5 seconds | Python, Tkinter |
-| **Seppuku SWARM** | Solana trading bot run by 14 small agents, with risk controls and an emergency stop | Python, Tkinter, Solana RPC |
-| **Sentinel Pipeline** | Paper-trading pipeline across stocks and crypto, with a reason logged for every trade | Python, NumPy, Tkinter |
-| **Seppuku DESK** | Crypto and forex paper-trading desk with signals, charts and trade history | Python, Tkinter, SQLite |
-| **MediaDeck** | Fast, folder-based player for videos, GIFs and images | Python, PySide6 (Qt), FFmpeg, OpenCV |
-| **Gold Watch** | Live gold and silver prices with alerts and charts up to 30 days | Python, Tkinter, SQLite |
-| **Seppuku VAULT** | Tracks what a collection is worth, and adds items by webcam | Python, Tkinter |
-| **Lead Finder** | Finds people asking for help online, ranks the posts and drafts a reply | Python, Tkinter |
-| **Purge Tool** | Finds and clears out old files, with a preview first | Python, Tkinter |
+`Python` `Tkinter`
 
-## Coursework
+### Seppuku VAULT
+I collect trading cards, coins, bullion, comics and toys, and I wanted to know what it all adds up to. VAULT keeps a price history for every piece, and I can add something by holding it up to the webcam.
 
-[artemis-portfolio](https://github.com/seppukuz/artemis-portfolio): security assessment reports and refactored code for Artemis Financial, a Computer Science class project.
+`Python` `Tkinter`
 
-## What I work with
+### MediaDeck
+My media player kept crashing and the other one I tried was too limited, so I wrote my own. It opens videos, GIFs and pictures together, straight from my folders, with playlists and a slideshow.
 
-**Languages:** Python, C++, Java, SQL, HTML, PHP
+`Python` `PySide6 (Qt)` `FFmpeg` `OpenCV`
 
-**Desktop apps:** Tkinter, PySide6 / Qt, custom-drawn interfaces, dark and light themes
+### Seppuku SWARM
+My most ambitious experiment: a Solana trading bot made of 14 small agents that each do one job, such as scouting, safety checks, position sizing or exits. It's retired now, but getting that many moving parts to work together was a project in itself.
 
-**Bots and data:** API integration, automation, web scraping, live dashboards, SQLite, charts
+`Python` `Tkinter` `Solana RPC`
 
-**Systems:** Windows (10+ years), Linux (8+ years)
+### Seppuku DESK
+A paper-trading desk for crypto and forex, with live prices, charts and a record of every trade. It's where I test ideas with pretend money.
 
-## What you get
+`Python` `Tkinter` `SQLite`
 
-- Clean, working code
-- A polished interface
-- Clear instructions to run it
-- Fixes until it does what you need
+### Sentinel Pipeline
+A paper-trading terminal that watches stocks and crypto, filters what it finds and writes down the reason for every trade.
 
-*The trading projects are tools and automation, not financial advice, and they don't promise profits.*
+`Python` `NumPy` `Tkinter`
+
+### Gold Watch
+A small monitor for gold and silver prices. It saves its own history, and the charts are drawn by hand on a Tkinter canvas instead of using a chart library.
+
+`Python` `Tkinter` `SQLite`
+
+### Lead Finder
+Searches public posts for topics I choose and ranks what it finds.
+
+`Python` `Tkinter`
+
+### Purge Tool
+Finds old files that are eating disk space and shows me everything before it deletes a thing.
+
+`Python` `Tkinter`
+
+## From school
+
+[artemis-portfolio](https://github.com/seppukuz/artemis-portfolio) is my secure coding work: a security assessment and refactored code for Artemis Financial.
+
+## Languages and systems
+
+Mostly Python. I also write C++, Java, SQL, HTML and PHP. I've used Windows for more than 10 years and Linux for more than 8.
